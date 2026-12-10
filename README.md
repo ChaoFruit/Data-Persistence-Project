@@ -4,7 +4,7 @@ Data Persistence Project
 
 Description
 
-Brick breaker game with high score functionality
+* Brick breaker game with high score functionality
 
 
 
